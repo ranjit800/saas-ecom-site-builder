@@ -1,0 +1,95 @@
+# ==============================================================================
+# GLOBAL IGNORES
+# ==============================================================================
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Testing
+coverage/
+.nyc_output/
+
+# Production Build Objects
+dist/
+build/
+out/
+.next/
+
+# Environment Variables
+.env
+.env.test
+.env.production
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Keep example files
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# System Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE & Editor Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.project
+.classpath
+.cproject
+.settings/
+
+# ==============================================================================
+# ADMIN APP (Next.js)
+# ==============================================================================
+admin-app/node_modules/
+admin-app/.next/
+admin-app/out/
+admin-app/build/
+admin-app/dist/
+admin-app/.env
+admin-app/.env.local
+admin-app/.env.production
+admin-app/.env.development
+admin-app/coverage/
+
+# ==============================================================================
+# CUSTOMER APP (Next.js)
+# ==============================================================================
+customer-app/node_modules/
+customer-app/.next/
+customer-app/out/
+customer-app/build/
+customer-app/dist/
+customer-app/.env
+customer-app/.env.local
+customer-app/.env.production
+customer-app/.env.development
+customer-app/coverage/
+
+# ==============================================================================
+# BACKEND (Node.js/Express)
+# ==============================================================================
+backend/node_modules/
+backend/dist/
+backend/build/
+backend/.env
+backend/coverage/
+backend/logs/
